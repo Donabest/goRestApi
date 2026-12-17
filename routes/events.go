@@ -25,7 +25,7 @@ func createEvent(context *gin.Context) {
 		return
 	}
 
-	context.JSON(http.StatusCreated, gin.H{"message": "Event Creaed", "event": event})
+	context.JSON(http.StatusCreated, gin.H{"message": "Event Created", "event": event})
 
 }
 
