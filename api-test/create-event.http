@@ -1,9 +1,10 @@
 POST http://localhost:8080/events
 Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzk3NjE2OTg1LCJ1c2VySWQiOjJ9.Ueg1ZZh32e_uRKo02hbe_COE29MrnMB5h4VZoxPjEvE
 
 {
-    "name":"Test Event 7",
-    "description":"A test event",
+    "name":"Test Event 2",
+    "description":"A test event 1",
     "location":"A test loc",
     "dateTime":"2025-01-01T15:30:00.000Z"
 }

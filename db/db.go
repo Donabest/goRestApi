@@ -36,6 +36,7 @@ func createTable() {
 	if err != nil {
 		panic("Could not create users table.")
 	}
+
 	createEventTable := `
 	CREATE TABLE IF NOT EXISTS events (
 	   id   INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -52,5 +53,21 @@ func createTable() {
 
 	if err != nil {
 		panic("Could not create event table.")
+	}
+
+	createRegistrationsTable := `
+	CREATE TABLE IF NOT EXISTS registrations (
+	   id   INTEGER PRIMARY KEY AUTOINCREMENT,
+	   event_id  INTEGER,
+	   user_id  INTEGER,
+	   FOREIGN KEY(event_id) REFERENCES events(id),
+	   FORRIGN KEY(user_id) REFERENCES users(id)
+	)
+	`
+
+	_, err = DB.Exec(createRegistrationsTable)
+
+	if err != nil {
+		panic("Could not create registration table.")
 	}
 }

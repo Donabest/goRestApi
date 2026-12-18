@@ -1,0 +1,6 @@
+POST http://localhost:8080/login
+
+{
+    "email":"test2@example.com",
+    "password":"test1234"
+}
